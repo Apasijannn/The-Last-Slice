@@ -26,7 +26,7 @@ Film pendek animasi 3D bergaya LEGO dan komik, dibuat di Blender oleh **Tim DING
 <div align="center">
 <a href="The-Last-Slice.mp4"><img src="gambar_readme/poster.jpg" alt="Tonton film The Last Slice, 1 menit 3 detik" width="100%"></a>
 
-**[Tonton versi penuh, 1080p dengan suara](The-Last-Slice.mp4)**
+**[Tonton versi penuh](The-Last-Slice.mp4)**
 </div>
 
 ### Cuplikan
