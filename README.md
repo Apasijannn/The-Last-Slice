@@ -63,12 +63,34 @@ Sebelum melompat, Miles menunduk. Kedua lengannya terangkat saat ia melayang, la
 Proyek akhir Pemodelan 3D, Institut Teknologi Sepuluh Nopember.
 
 <details>
-<summary>Referensi dan hak cipta</summary>
+<summary><b>Daftar pustaka dan kredit</b></summary>
+
+<p><b>Gaya visual dan pemodelan LEGO</b></p>
 <ul>
-<li>Sony Pictures Imageworks, <i>Spider-Man: Into the Spider-Verse</i></li>
-<li>TiNKLe, <a href="https://youtu.be/Pd_KgjkaP9g">jaring LEGO</a> dan <a href="https://youtu.be/w16axobnTrw">animasi ayunan</a></li>
-<li>CNR_Animates, <a href="https://youtu.be/uGnPdU8vZ7Y">rig wajah LEGO Spider-Man</a></li>
-<li>Aneesh Arts, <a href="https://youtu.be/c2H8VdyiXLY">shader bergaya Spider-Verse</a></li>
+<li>Sony Pictures Imageworks. <i>Spider-Man: Into the Spider-Verse</i>.</li>
+<li>Ian Failes (2014). <a href="https://www.fxguide.com/fxfeatured/brick-by-brick-how-animal-logic-crafted-the-lego-movie/"><i>Brick-by-brick: how Animal Logic crafted The LEGO Movie</i></a>. fxguide.</li>
+<li>3D Nato. <a href="https://youtube.com/playlist?list=PLS5QRMAXegZRW-19ioAw52v-y6GBEll8-"><i>LEGO Minifigure Blender Course</i></a>. Seri tutorial di YouTube.</li>
+<li>kakapo. <a href="https://www.mecabricks.com/en/models/X8jOprB9vYJ">Model referensi minifigur Miles Morales</a>. Mecabricks.</li>
 </ul>
+
+<p><b>Rig wajah, jaring, dan animasi</b></p>
+<ul>
+<li>CNR_Animates. <a href="https://youtu.be/uGnPdU8vZ7Y"><i>How to Use Lego Spiderman Face Rig in Blender</i></a>. YouTube.</li>
+<li>TiNKLe. <a href="https://youtu.be/Pd_KgjkaP9g"><i>How to Make Spider Webs in Blender for Lego Spider-Man</i></a>. YouTube.</li>
+<li>TiNKLe. <a href="https://youtu.be/w16axobnTrw"><i>How to Animate LEGO Spider-Man Web Swing</i></a>. YouTube.</li>
+</ul>
+
+<p><b>Shader komik</b></p>
+<ul>
+<li>Aneesh Arts. <a href="https://youtu.be/c2H8VdyiXLY"><i>I made Spider Verse Style Shader in Blender</i></a>. YouTube.</li>
+</ul>
+
+<p><b>Musik dan tata suara</b></p>
+<ul>
+<li>Musik dan suara Miles — Sound. Lihat <a href="The%20Last%20Slice.pptx">kredit audio pada slide terakhir</a>.</li>
+<li>Efek suara — Pixabay, Freesound, ElevenLabs, OpenGameArt, dan YouTube.</li>
+</ul>
+
+<p><b>Hak cipta</b></p>
 <p>Proyek kuliah nonkomersial. Spider-Man dan Miles Morales adalah milik Marvel. LEGO adalah merek dagang The LEGO Group. Proyek ini tidak berafiliasi dengan keduanya.</p>
 </details>
