@@ -105,19 +105,6 @@ Gayanya dibangun dalam dua lapis. Material memotong bayangan menjadi tegas dan m
 
 ![Lapisan gaya komik satu per satu](gambar_readme/gaya-komik.jpg)
 
-<details>
-<summary><b>Masalah yang kami pecahkan</b></summary>
-<br>
-
-| Masalah | Solusi |
-|---|---|
-| Kamar terlalu berat | Geometri dibentuk ulang, detail kecil dipindah ke tekstur |
-| Shader rumit, 358 node | Diringkas menjadi 44 node yang dipakai bersama |
-| Mata hanya gambar cetak | Diganti mata 3D dengan tulang dan shape key |
-| Jaring harus disusun satu per satu | Disusun otomatis dengan Geometry Nodes |
-| Ayunan terasa lambat | Dipercepat 1,25 sampai 1,65 kali, paling cepat di titik terendah |
-
-</details>
 
 ---
 
