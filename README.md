@@ -1,138 +1,74 @@
-<div align="center">
+<p><a href="The-Last-Slice.mp4"><picture><source media="(max-width: 630px)" srcset="gambar_readme/dingo/cover-hp.jpg"><img src="gambar_readme/dingo/cover.jpg" width="100%" alt="Spider-Man — The Last Slice, film animasi 3D karya Tim DINGO. Buka film lengkap."></picture></a></p>
 
-<img src="gambar_readme/sampul.jpg" alt="Sampul film Spider-Man: The Last Slice" width="100%">
+<p align="center"><a href="The-Last-Slice.mp4"><img src="gambar_readme/dingo/t-film.png" width="32%" alt="Buka film MP4"></a> <a href="The-Last-Slice.blend"><img src="gambar_readme/dingo/t-blender.png" width="32%" alt="Buka berkas Blender"></a> <a href="The%20Last%20Slice.pptx"><img src="gambar_readme/dingo/t-slide.png" width="32%" alt="Buka slide presentasi"></a></p>
 
-# The Last Slice
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="gambar_readme/dingo/cerita-dark.png"><img src="gambar_readme/dingo/cerita-light.png" width="156" alt="Cerita"></picture></h2>
 
-**Satu potong piza. Satu kotak yang terbang. Satu kota untuk dikejar.**
+**Baru satu gigitan.** Angin menerbangkan kotak piza Miles ke luar jendela. Ia pun melompat menyusul.
 
-Film pendek animasi 3D bergaya LEGO dan komik, dibuat di Blender oleh **Tim DINGO**.
-
-![Blender 5.2](https://img.shields.io/badge/Blender-5.2-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![EEVEE](https://img.shields.io/badge/Render-EEVEE-1F2A5A?style=for-the-badge)
-![63 detik](https://img.shields.io/badge/Durasi-63_detik-E0203F?style=for-the-badge)
-![24 fps](https://img.shields.io/badge/24_fps-1080p-FFC928?style=for-the-badge)
-
-[Tonton](#tonton-filmnya) • [Cerita](#cerita) • [Di balik layar](#di-balik-layar) • [Buka filenya](#buka-filenya) • [Tim](#tim-dingo)
-
-</div>
-
----
-
-## Tonton filmnya
-
-<!-- VIDEO: tempel tautan https://github.com/user-attachments/assets/... di baris kosong bawah ini, lalu hapus blok poster -->
-
-<div align="center">
-<a href="The-Last-Slice.mp4"><img src="gambar_readme/poster.jpg" alt="Tonton film The Last Slice, 1 menit 3 detik" width="100%"></a>
-
-**[Tonton versi penuh](The-Last-Slice.mp4)**
-</div>
-
-### Cuplikan
-
-<div align="center">
-<img src="gambar_readme/cuplikan.gif" alt="Cuplikan film: Miles lapar, melompat, mengejar kotak piza, dan berayun" width="80%">
-</div>
-
-![Enam adegan dari film](gambar_readme/galeri.jpg)
-
-## Cerita
-
-Miles kelaparan, dan hanya tersisa satu potong piza. Baru satu gigitan, angin menerbangkan kotaknya keluar jendela. Dia melompat, menembakkan jaring, berayun di antara gedung, dan akhirnya berhasil menangkap kotak itu.
+<p><picture><source media="(max-width: 630px)" srcset="gambar_readme/dingo/panel-hp.jpg"><img src="gambar_readme/dingo/panel.jpg" width="100%" alt="Tinggal satu potong piza. Angin masuk, kotaknya terbang, dan Miles berayun mengejarnya."></picture></p>
 
 <details>
-<summary><b>Akhir ceritanya (spoiler)</b></summary>
-<br>
-
-Kotaknya kosong. Potongan terakhir itu ada di tangannya sejak tadi.
-
+<summary>Cuplikan film</summary>
+<p align="center"><img src="gambar_readme/cuplikan.gif" width="480" alt="Miles beranjak dari kasur dan mengejar kotak piza."></p>
 </details>
 
-## Angka di balik film
+<details>
+<summary>Akhir cerita <i>(spoiler)</i></summary>
+<p>Miles berhasil menangkap kotaknya. Kosong. Sejak tadi, potongan terakhir itu ada di tangannya.</p>
+</details>
 
-| 1.515 | 36 | 21.146 | 30 | 56 |
-|:---:|:---:|:---:|:---:|:---:|
-| frame | shot kamera | segitiga untuk kamar dan kota | tulang di tiga rig | node penyusun jaring |
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="gambar_readme/dingo/produksi-dark.png"><img src="gambar_readme/dingo/produksi-light.png" width="252" alt="Di balik layar"></picture></h2>
 
----
+**36 shot** mengikuti Miles dari kamar ke atap seberang. Pilih panel untuk melihat prosesnya di Blender.
 
-## Di balik layar
+<p align="center"><a href="gambar_readme/modeling.jpg"><img src="gambar_readme/dingo/kota.jpg" width="410" alt="Kamar dan kota. Lihat proses modeling dari balok dasar hingga lingkungan LEGO."></a> &nbsp; <a href="gambar_readme/rig-wajah.jpg"><img src="gambar_readme/dingo/mata.jpg" width="410" alt="Ekspresi Miles. Lihat enam tulang pengendali tiap lensa topeng."></a></p>
 
-### Dunia dari balok sederhana
+<p align="center"><a href="gambar_readme/jaring.jpg"><img src="gambar_readme/dingo/ayun.jpg" width="410" alt="Jaring dan gerakan. Lihat cara menyusun tali jaring dari satu kurva."></a> &nbsp; <a href="gambar_readme/gaya-komik.jpg"><img src="gambar_readme/dingo/cetak.jpg" width="410" alt="Warna dan tinta. Bandingkan bayangan, halftone, dan pendar."></a></p>
 
-Kamar Miles dan kotanya disusun dari kubus dan silinder, lalu diberi bevel, stud, dan material. Versi awal kamar memakai sekitar 157.000 segitiga. Setelah dibentuk ulang, kamar **dan** seluruh kota hanya memakai 21.146.
+Sebelum melompat, Miles menunduk. Kedua lengannya terangkat saat ia melayang, lalu turun saat mendarat.
 
-![Tahap modeling dari bentuk dasar sampai hasil akhir](gambar_readme/modeling.jpg)
+<p align="center"><a href="gambar_readme/animasi.jpg"><picture><source media="(max-width: 630px)" srcset="gambar_readme/dingo/loncat-hp.jpg"><img src="gambar_readme/dingo/loncat.jpg" width="100%" alt="Lima pose lompatan Miles pada frame 163, 181, 190, 198, dan 213. Buka diagram ayunan dan salto."></picture></a></p>
 
-### Miles, mainan yang punya perasaan
+<details>
+<summary>Bagaimana Miles berekspresi di balik topeng?</summary>
+<p>Sepuluh tulang menggerakkan tubuh Miles. Siku dan lututnya tetap kaku seperti minifigur LEGO. Untuk menunjukkan rasa panik, kami memiringkan kepala dan melebarkan lensa. Kami menyimpan 24 ekspresi sebagai <i>shape key</i>.</p>
+<img src="gambar_readme/miles.jpg" width="100%" alt="Model Miles dari wireframe sampai penampilan akhir di film.">
+</details>
 
-Badannya kaku seperti minifigure asli: satu bagian, satu tulang, tanpa siku dan lutut.
+<details>
+<summary>Bagaimana Miles berayun?</summary>
+<p>Dua ujung kurva mengikuti tangan Miles dan titik kait pada derek. Tiga kontrol mengatur lengkungan di antaranya. Geometry Nodes memilin tali dan menempatkan bagian LEGO di sepanjang kurva.</p>
+<p align="center"><img src="gambar_readme/ayunan.gif" width="480" alt="Miles berayun, melepas jaring, lalu salto."></p>
+</details>
 
-![Miles dari rangka sampai masuk ke film](gambar_readme/miles.jpg)
+<details>
+<summary>Spesifikasi film dan cara membuka proyek</summary>
+<p>MP4 1920 × 1080 dengan audio stereo. Sebanyak 1.515 frame pada 24 fps menghasilkan durasi 63,125 detik.</p>
+<ol>
+<li>Buka <a href="The-Last-Slice.blend">The-Last-Slice.blend</a> dan tekan <kbd>Numpad 0</kbd> untuk melihat melalui kamera.</li>
+<li>Tekan <kbd>Spasi</kbd> untuk memutar atau menjeda animasi.</li>
+<li>Tekan <kbd>Z</kbd> lalu pilih <b>Rendered</b> untuk memeriksa material, atau <kbd>F12</kbd> untuk merender satu frame.</li>
+</ol>
+</details>
 
-Karena Miles bertopeng, seluruh emosinya ada di mata. Matanya dibentuk dari 12 titik, digerakkan enam tulang di setiap sisi, dan punya 24 bentuk ekspresi.
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="gambar_readme/dingo/tim-dark.png"><img src="gambar_readme/dingo/tim-light.png" width="193" alt="Tim DINGO"></picture></h2>
 
-![Rig wajah dengan 12 tulang](gambar_readme/rig-wajah.jpg)
+<p><img src="gambar_readme/dingo/kru.jpg" width="100%" alt="Gwen untuk Sitti, Miles untuk Ghazanfar, dan Peter untuk Fa’iz."></p>
 
-### Jaring yang menyusun dirinya sendiri
+- **Sitti Aminah** — Kamar, kota, material, dan pencahayaan
+- **Muhammad Dayyan Ghazanfar Latief** — Model Miles, rig, jaring, dan animasi
+- **Fa'iz Akbar Hizbullah** — Kamera, efek visual, audio, dan judul
 
-Animator hanya menggerakkan satu kurva. Geometry Nodes memilinnya menjadi tali, lalu memasang bagian LEGO di sepanjang tali secara otomatis.
+Proyek akhir Pemodelan 3D, Institut Teknologi Sepuluh Nopember.
 
-![Empat tahap jaring](gambar_readme/jaring.jpg)
-
-```mermaid
-flowchart LR
-    A[Tangan Miles] --> C[Rig jaring]
-    B[Titik sasaran] --> C
-    C --> D[Satu kurva]
-    D --> E[Tali pilin]
-    E --> F[Bagian LEGO]
-    F --> G[Jaring siap ditembakkan]
-```
-
-### Berayun, lepas, salto
-
-Titik jaring menempel di crane, dan badan Miles mengikuti busur di bawahnya. Adegan tenang memakai pose yang berganti tiap dua frame seperti stop motion, sedangkan adegan aksi bergerak halus di setiap frame.
-
-<div align="center">
-<img src="gambar_readme/ayunan.gif" alt="Miles menembak jaring, berayun, salto, lalu mendarat" width="80%">
-</div>
-
-### Tampilan seperti komik cetak
-
-Gayanya dibangun dalam dua lapis. Material memotong bayangan menjadi tegas dan memberi titik halftone. Compositor menambahkan garis tinta, pendar, dan geser warna.
-
-![Lapisan gaya komik satu per satu](gambar_readme/gaya-komik.jpg)
-
-
----
-
-## Buka filenya
-
-1. Unduh [`The-Last-Slice.blend`](The-Last-Slice.blend), lalu buka dengan Blender 5.2 atau yang lebih baru.
-2. Tekan `Numpad 0` untuk melihat dari kamera film, lalu `Spasi` untuk memutar.
-3. Tekan `Z` dan pilih **Rendered** untuk melihat gaya komiknya, atau `F12` untuk merender satu frame.
-
-Semua model, tekstur, kamera, dan animasi ada di satu file itu. Suaranya ada di [versi video](The-Last-Slice.mp4). Blender perlu waktu untuk menyiapkan shader saat pertama dibuka.
-
-## Tim DINGO
-
-| Nama | Peran |
-|---|---|
-| Sitti Aminah | Environment, material, cahaya |
-| Muhammad Dayyan Ghazanfar Latief | Miles, rig, jaring, animasi |
-| Fa'iz Akbar Hizbullah | Kamera, efek, suara, judul |
-
-Final Project mata kuliah Pemodelan 3D, Institut Teknologi Sepuluh Nopember.
-
-## Referensi dan catatan
-
-- *Spider-Man: Into the Spider-Verse*, Sony Pictures Imageworks
-- TiNKLe: [membuat jaring LEGO](https://youtu.be/Pd_KgjkaP9g) dan [animasi berayun](https://youtu.be/w16axobnTrw)
-- CNR_Animates: [rig wajah LEGO Spider-Man](https://youtu.be/uGnPdU8vZ7Y)
-- Aneesh Arts: [shader bergaya Spider-Verse](https://youtu.be/c2H8VdyiXLY)
-
-Sebagian model, rig, animasi, shader, dan audio dikerjakan dengan bantuan AI, lalu diarahkan dan direvisi oleh tim.
-
-<sub>Proyek kuliah nonkomersial. Spider-Man dan Miles Morales adalah milik Marvel. LEGO adalah merek dagang The LEGO Group. Proyek ini tidak berafiliasi dengan keduanya.</sub>
+<details>
+<summary>Referensi dan hak cipta</summary>
+<ul>
+<li>Sony Pictures Imageworks, <i>Spider-Man: Into the Spider-Verse</i></li>
+<li>TiNKLe, <a href="https://youtu.be/Pd_KgjkaP9g">jaring LEGO</a> dan <a href="https://youtu.be/w16axobnTrw">animasi ayunan</a></li>
+<li>CNR_Animates, <a href="https://youtu.be/uGnPdU8vZ7Y">rig wajah LEGO Spider-Man</a></li>
+<li>Aneesh Arts, <a href="https://youtu.be/c2H8VdyiXLY">shader bergaya Spider-Verse</a></li>
+</ul>
+<p>Proyek kuliah nonkomersial. Spider-Man dan Miles Morales adalah milik Marvel. LEGO adalah merek dagang The LEGO Group. Proyek ini tidak berafiliasi dengan keduanya.</p>
+</details>
