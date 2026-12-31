@@ -20,15 +20,15 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="gambar_readme/dingo/produksi-dark.png"><img src="gambar_readme/dingo/produksi-light.png" width="252" alt="Di balik layar"></picture></h2>
 
-**36 shot** mengikuti Miles dari kamar ke atap seberang. Pilih panel untuk melihat prosesnya di Blender.
+**36 shot** mengikuti Miles dari kamar ke atap seberang. Klik gambar untuk melihat model, tahapan kerja di Blender, dan cuplikan film.
 
-<p align="center"><a href="gambar_readme/modeling.jpg"><img src="gambar_readme/dingo/kota.jpg" width="410" alt="Kamar dan kota. Lihat proses modeling dari balok dasar hingga lingkungan LEGO."></a> &nbsp; <a href="gambar_readme/rig-wajah.jpg"><img src="gambar_readme/dingo/mata.jpg" width="410" alt="Ekspresi Miles. Lihat enam tulang pengendali tiap lensa topeng."></a></p>
+<p align="center"><a href="gambar_readme/modeling.jpg"><img src="gambar_readme/dingo/kota.jpg" width="410" alt="Kamar dan kota. Bandingkan model kamar dan blok kota dengan tampilannya di film."></a> &nbsp; <a href="gambar_readme/rig-wajah.jpg"><img src="gambar_readme/dingo/mata.jpg" width="410" alt="Ekspresi Miles. Lihat enam tulang pada lensa kiri dan 12 ekspresi topeng Miles."></a></p>
 
-<p align="center"><a href="gambar_readme/jaring.jpg"><img src="gambar_readme/dingo/ayun.jpg" width="410" alt="Jaring dan gerakan. Lihat cara menyusun tali jaring dari satu kurva."></a> &nbsp; <a href="gambar_readme/gaya-komik.jpg"><img src="gambar_readme/dingo/cetak.jpg" width="410" alt="Warna dan tinta. Bandingkan bayangan, halftone, dan pendar."></a></p>
+<p align="center"><a href="gambar_readme/jaring.jpg"><img src="gambar_readme/dingo/ayun.jpg" width="410" alt="Jaring dan gerakan. Lihat model jaring dan penggunaannya dalam tiga adegan film."></a> &nbsp; <a href="gambar_readme/gaya-komik.jpg"><img src="gambar_readme/dingo/cetak.jpg" width="410" alt="Warna dan tinta. Lihat tahapan shader komik dari warna dasar hingga pendar dan hasilnya di film."></a></p>
 
-Sebelum melompat, Miles menunduk. Kedua lengannya terangkat saat ia melayang, lalu turun saat mendarat.
+Miles menembakkan jaring ke derek, berayun di antara gedung, lalu salto dan mendarat di atap seberang. Pizanya masih di tangan.
 
-<p align="center"><a href="gambar_readme/animasi.jpg"><picture><source media="(max-width: 630px)" srcset="gambar_readme/dingo/loncat-hp.jpg"><img src="gambar_readme/dingo/loncat.jpg" width="100%" alt="Lima pose lompatan Miles pada frame 163, 181, 190, 198, dan 213. Buka diagram ayunan dan salto."></picture></a></p>
+<p align="center"><a href="gambar_readme/animasi.jpg"><picture><source media="(max-width: 630px)" srcset="gambar_readme/dingo/loncat-hp.jpg"><img src="gambar_readme/dingo/loncat.jpg" width="100%" alt="Diagram gerak Miles dari tembakan jaring hingga mendarat. Garis putus-putus menunjukkan lintasan ayunan dan salto. Klik untuk memperbesar."></picture></a></p>
 
 <details>
 <summary>Bagaimana Miles berekspresi di balik topeng?</summary>
